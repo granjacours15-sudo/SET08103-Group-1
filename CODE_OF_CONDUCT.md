@@ -1,6 +1,6 @@
 Code of Conduct
 
-Purpose & Scope:
+Purpose & Scope:granjacours15-sudo/SET08103-Group-1
 
 Our team is committed to creating a collaborative, respectful, and inclusive environment while developing software that provides easy access to reporting on population information via an SQL database. 
 
